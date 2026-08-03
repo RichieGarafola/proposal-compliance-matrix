@@ -1,0 +1,26 @@
+req_id,volume,section,requirement_type,requirement_text,page_ref,shall_shall_not
+L-001,Volume I,L.1 Technical Approach,Mandatory,"The offeror shall describe its technical approach for designing, developing, and deploying the cloud-based data analytics platform.",L-12,SHALL
+L-002,Volume I,L.1 Technical Approach,Mandatory,"The offeror shall demonstrate experience migrating legacy on-premise systems to AWS GovCloud or Azure Government environments.",L-12,SHALL
+L-003,Volume I,L.1 Technical Approach,Mandatory,"The offeror shall describe its approach to implementing a zero-trust network architecture across all delivered systems.",L-13,SHALL
+L-004,Volume I,L.1 Technical Approach,Mandatory,"The offeror shall explain how it will ensure FedRAMP High authorization compliance for all cloud services.",L-13,SHALL
+L-005,Volume I,L.1 Technical Approach,Desirable,"The offeror should describe its use of DevSecOps pipelines including CI/CD tooling and automated security scanning.",L-14,SHOULD
+L-006,Volume I,L.1 Technical Approach,Mandatory,"The offeror shall provide a technical architecture diagram illustrating system components, data flows, and integration points.",L-14,SHALL
+L-007,Volume I,L.2 Data Management,Mandatory,"The offeror shall describe its approach to data governance including data cataloging, lineage tracking, and metadata management.",L-15,SHALL
+L-008,Volume I,L.2 Data Management,Mandatory,"The offeror shall explain how personally identifiable information (PII) will be identified, protected, and handled throughout the contract.",L-15,SHALL
+L-009,Volume I,L.2 Data Management,Mandatory,"The offeror shall describe its data quality assurance processes including validation rules, exception handling, and audit trails.",L-16,SHALL
+L-010,Volume I,L.2 Data Management,Desirable,"The offeror should demonstrate experience implementing master data management (MDM) solutions in a federal environment.",L-16,SHOULD
+L-011,Volume II,L.3 Management Approach,Mandatory,"The offeror shall describe its program management approach including organizational structure, roles, and lines of authority.",L-18,SHALL
+L-012,Volume II,L.3 Management Approach,Mandatory,"The offeror shall provide a staffing plan identifying key personnel, labor categories, and transition strategy for incumbent work.",L-18,SHALL
+L-013,Volume II,L.3 Management Approach,Mandatory,"The offeror shall describe its quality management system (QMS) and how it will monitor and report on contract performance.",L-19,SHALL
+L-014,Volume II,L.3 Management Approach,Mandatory,"The offeror shall explain its risk management framework including risk identification, assessment, mitigation, and monitoring processes.",L-19,SHALL
+L-015,Volume II,L.3 Management Approach,Desirable,"The offeror should describe its approach to knowledge transfer and ensuring continuity of operations during transitions.",L-20,SHOULD
+L-016,Volume II,L.3 Management Approach,Mandatory,"The offeror shall provide resumes for all key personnel including Program Manager, Technical Lead, and Data Architect.",L-20,SHALL
+L-017,Volume III,L.4 Past Performance,Mandatory,"The offeror shall provide at least three relevant past performance references for similar federal IT modernization contracts performed within the last five years.",L-22,SHALL
+L-018,Volume III,L.4 Past Performance,Mandatory,"Each past performance reference shall include contract number, agency POC contact information, period of performance, and dollar value.",L-22,SHALL
+L-019,Volume III,L.4 Past Performance,Mandatory,"The offeror shall describe how each referenced contract is relevant to the scope and complexity of this requirement.",L-23,SHALL
+L-020,Volume III,L.4 Past Performance,Desirable,"The offeror should highlight any awards, commendations, or exceptional CPARS ratings received on referenced contracts.",L-23,SHOULD
+L-021,Volume IV,L.5 Price/Cost,Mandatory,"The offeror shall provide a fully loaded labor rate for each labor category proposed, including all direct costs, fringe, overhead, and G&A.",L-25,SHALL
+L-022,Volume IV,L.5 Price/Cost,Mandatory,"The offeror shall include a cost narrative explaining all assumptions, basis of estimate, and any cost risks identified.",L-25,SHALL
+L-023,Volume IV,L.5 Price/Cost,Mandatory,"The offeror shall provide a staffing mix matrix showing labor hours by labor category by contract year.",L-26,SHALL
+L-024,Volume V,L.6 Security,Mandatory,"The offeror shall describe its approach to obtaining and maintaining personnel security clearances at the level required by this contract.",L-28,SHALL
+L-025,Volume V,L.6 Security,Mandatory,"The offeror shall explain its plan for conducting background investigations and adjudications for all contract personnel.",L-28,SHALL
